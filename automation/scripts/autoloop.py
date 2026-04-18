@@ -74,6 +74,12 @@ def run_one_iteration():
 
     if "EditMode exit: 0" in summary:
         state["failures"] = 0
+
+        commit_result = run_command(r'cmd /c automation\scripts\auto-commit.bat')
+        log.append("=== Auto Commit STDOUT ===")
+        log.append(commit_result.stdout)
+        log.append("=== Auto Commit STDERR ===")
+        log.append(commit_result.stderr)
     else:
         state["failures"] += 1
 
