@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "unity": {
+      "type": "local",
+      "command": [
+        "C:\\Users\\pinyu\\.unity\\relay\\relay_win.exe",
+        "--mcp"
+      ],
+      "enabled": true
+    }
+  },
+  "permission": {
+    "*": "allow",
+    "bash": {
+      "*": "allow",
+      "cmd /c automation\\scripts\\run-unity-tests.bat": "allow",
+      "powershell *": "allow",
+      "git status": "allow",
+      "git diff *": "allow"
+    }
+  }
+}
