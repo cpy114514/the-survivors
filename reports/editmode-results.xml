@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.0392655">
+  <test-suite type="TestSuite" id="1000" name="the survivors" fullname="the survivors" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.039266" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="Tests.dll" fullname="D:/AIGameDeveloper/TheSurvivors_work/Library/ScriptAssemblies/Tests.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.031434" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="18964" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="NewTestScript" fullname="NewTestScript" classname="NewTestScript" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.026134" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="NewTestScriptSimplePasses" fullname="NewTestScript.NewTestScriptSimplePasses" methodname="NewTestScriptSimplePasses" classname="NewTestScript" runstate="Runnable" seed="500902093" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.006818" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="NewTestScriptWithEnumeratorPasses" fullname="NewTestScript.NewTestScriptWithEnumeratorPasses" methodname="NewTestScriptWithEnumeratorPasses" classname="NewTestScript" runstate="Runnable" seed="1866109146" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.003932" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1004" name="SmokeTest" fullname="SmokeTest" classname="SmokeTest" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.003967" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1005" name="BasicTestPasses" fullname="SmokeTest.BasicTestPasses" methodname="BasicTestPasses" classname="SmokeTest" runstate="Runnable" seed="846674009" result="Passed" start-time="2026-04-18 23:37:18Z" end-time="2026-04-18 23:37:18Z" duration="0.003421" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/pinyu/AppData/LocalLow/DefaultCompany/the survivors\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

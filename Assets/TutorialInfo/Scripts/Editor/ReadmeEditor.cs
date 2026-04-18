@@ -18,6 +18,9 @@ public class ReadmeEditor : Editor
 
     static ReadmeEditor()
     {
+        if (Application.isBatchMode)
+            return;
+
         EditorApplication.delayCall += SelectReadmeAutomatically;
     }
 
@@ -53,6 +56,9 @@ public class ReadmeEditor : Editor
 
     static void SelectReadmeAutomatically()
     {
+        if (Application.isBatchMode)
+            return;
+
         if (!SessionState.GetBool(s_ShowedReadmeSessionStateName, false))
         {
             var readme = SelectReadme();
@@ -68,10 +74,17 @@ public class ReadmeEditor : Editor
 
     static void LoadLayout()
     {
+        var layoutPath = Path.Combine(Application.dataPath, "TutorialInfo/Layout.wlt");
+        if (!File.Exists(layoutPath))
+        {
+            Debug.LogWarning($"Could not find the Readme layout at {layoutPath}");
+            return;
+        }
+
         var assembly = typeof(EditorApplication).Assembly;
         var windowLayoutType = assembly.GetType("UnityEditor.WindowLayout", true);
         var method = windowLayoutType.GetMethod("LoadWindowLayout", BindingFlags.Public | BindingFlags.Static);
-        method.Invoke(null, new object[] { Path.Combine(Application.dataPath, "TutorialInfo/Layout.wlt"), false });
+        method.Invoke(null, new object[] { layoutPath, false });
     }
 
     static Readme SelectReadme()
