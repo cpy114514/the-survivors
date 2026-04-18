@@ -1,0 +1,24 @@
+Read AGENTS.md first.
+
+Fix the previous gameplay content test so the result is visible in the scene and in play mode.
+
+Task:
+- Ensure Assets/Scripts/SimpleContentTest.cs exists and is correct
+- Attach SimpleContentTest to Main Camera in Assets/Scenes/SampleScene.unity
+- Save the scene asset after attaching the component
+- Do not modify unrelated systems
+
+Before coding:
+1. explain the smallest safe implementation
+2. explain how you will persist the scene change
+
+Before testing:
+1. run taskkill /F /IM Unity.exe
+
+After coding:
+2. run cmd /c automation\scripts\run-unity-tests.bat
+3. report:
+   - changed files
+   - whether SampleScene.unity was modified and saved
+   - whether EditMode tests passed
+   - how I can verify the cube in play mode
